@@ -765,3 +765,6 @@ html.m-intro body:before{content:'';position:fixed;inset:0;z-index:2000;backgrou
 .blog-link b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#d0ad75;color:#1b332e}
 .blog-link:active{transform:scale(.98)}
 @media(max-width:700px){.blog-link{margin-top:-14px;gap:11px;padding:10px;grid-template-columns:76px minmax(0,1fr) 32px}.blog-link img{width:76px;height:76px}.blog-link b{width:32px;height:32px}.blog-link span{font-size:16px}.blog-link small{font-size:9px;letter-spacing:.05em}}
+
+/* Hero name plate: espresso from the leather sofa in the 12/2026 portrait */
+.hero .portrait-label{background:#3a2d28;color:#f4ece1}.hero .portrait-label small{color:#d6c3ad}
